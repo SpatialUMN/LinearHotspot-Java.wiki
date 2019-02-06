@@ -16,7 +16,7 @@ occurring on these wide, high capacity and high-speed thoroughfares. Typically d
 high travel speeds, arterials are not built with pedestrians in mind (Fig. 2a). They lack sidewalks, crosswalks (or have
 crosswalks spaced too far apart), pedestrian refuges, street lighting, and school and public bus shelters [2].
 
-![alt text](http://url/to/img.png)
+![alt text](C:\Users\JingWe\Desktop\capstone\2a.emf)
 
 This lack of basic infrastructure can be lethal. For example, forty percent of fatalities occurred where no crosswalk was
 available [2]. Fig. 2c shows a map of pedestrian fatalities that occurred on Orange County roads from 2000 to 2009. Transportation planners and engineers need tools to assist them in identifying which frequently used road segments/stretches pose statistically significant levels of risk for pedestrians and consequently should be redesigned. A promising way to effectively discover such road segments/stretches raises from 
