@@ -43,3 +43,12 @@ an edge whose activities are densely clustered near N2 (i.e., A1, A2, A3, A4). T
 as a hotspot, however, the precise location which is actually <A1, A4> is not captured. In worse case, suppose the concentration of <A1, A4> exceeds the threshold but the overall concentration of the entire path <N1, N2> does not since it is compromised by the empty end <N1, A1>, this hotspot will be completely missed. To address this limitation, domain experts introduces dynamic segmentation which segments edges into sub-edges at each activity. This paper investigates dynamic segmentation in order to evaluate if paths between activities are hotspots. For example, <A1, A4> will be returned as a hotspot with a more precise location than <N1, N2> returned by the traditional techniques. In the other case that <N1, N2> is not qualified as a hotspot,<A1, A4> may also be return as a hotspot.
 
 Linear hotspot discovery can also be applied to other application domains. Certain types of crimes (e.g., assaults, street robbery) may form hotspots on transportation networks that represent roads needing more attention from police departments [4]. In addition, water quality changes on river networks may form hotspots that represent bursts of pollution [6].
+
+
+> [1] Y. Zheng, L. Capra, O. Wolfson, and H. Yang, “Urban computing: Concepts, methodologies, and applications,” ACM Trans. Intell. Syst. Technol., vol. 5, no. 3, pp. 38:1–38:55, 2014.  
+[2] M. Ernst, M. Lang, and S. Davis, “Dangerous by design: Solving the epidemic of preventable pedestrian deaths,” presented at the Transp. America: Surface Transp. Policy Partnership, Washington, DC, USA, 2011.  
+[3] M. D. of Transportation, “Bicycle and pedestrian safety initiative,” (2016). [Online]. Available: http://www.minnesotatzd.org/events/breakfasts/documents/bike_ped_initiatives.pdf  
+[4] Fatality analysis reporting system (FARS) encyclopedia, National Highway Traffic Safety Administration (NHTSA), (2014). [Online]. Available: ftp://ftp.nhtsa.dot.gov/fars/  
+[5] A. News, “Minneapolis man killed in crash on I-94 at highway 280,” (2016). [Online]. Available: http://kstp.com/news/
+interstate-94-highway-280-fatal-crash/4094871/  
+[6] D. Matthews, S. Effler, C. Driscoll, S. O’Donnell, and C. Matthews, “Electron budgets for the hypolimnion of a recovering urban lake, 1989–2004: Response to changes in organic carbon deposition and availability of electron acceptors,” Limnology Oceanography, vol. 53, pp. 743–759, 2008
