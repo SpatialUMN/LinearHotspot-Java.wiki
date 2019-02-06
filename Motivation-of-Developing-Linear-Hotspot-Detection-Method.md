@@ -17,7 +17,7 @@ high travel speeds, arterials are not built with pedestrians in mind (Fig. 2a). 
 crosswalks spaced too far apart), pedestrian refuges, street lighting, and school and public bus shelters [2].
 
 
-![](https://github.com/SpatialUMN/ LinearHotspot-Java/image/2a.png       )
+![](https://github.com/SpatialUMN/LinearHotspot-Java/image/2a.png)
       
 
 This lack of basic infrastructure can be lethal. For example, forty percent of fatalities occurred where no crosswalk was
