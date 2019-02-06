@@ -33,6 +33,9 @@ requires a road to be analyzed for structural mistakes by the transportation pla
 Transportation proposes that building lane separators for pedestrian sidewalks, bicycles and motorcycles along roads
 illustrated in Fig. 2b as a way to decrease the risk of traffic accidents [3]. In addition, lack of barriers between opposite traffic on specific parts of highways may lead to severe traffic accidents. For example, since Spring 2015, there were two fatal traffic accidents occurred on Minnesota Highway 280 at similar locations. The cars that lost control went to the flowing traffic on the opposite side since no barriers were in between along the highway segment [5].
 
+
+![Fig.1](https://github.com/SpatialUMN/LinearHotspot-Java/blob/master/image/1.png) Fig.1
+
 Traditional network-based techniques which consider edges atomic face a fundamental limitation in dealing with
 very long edge with a dense cluster of activities at one end of the edge. These techniques may either fail to capture the
 precise locations of the hotspots on such edges or even completely miss the hotspots. For example in Fig. 1, <N1, N2> is
