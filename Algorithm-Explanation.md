@@ -46,5 +46,20 @@ All routes r ∈ R with λ<sub>r</sub> ≥ θ<sub>λ</sub>,φ<sub>r</sub> ≥ θ
 
 The idea behind the neighbor node filter is to obtain the shortest path between a pair of activities by stitching
 together a shortest path between two static nodes in the original network (i.e., the network before dynamic segmentation)
-with paths between the activities and the static
-nodes. Due to the activity shuffle, the dynamically segmented spatial network changes during each Monte Carlo simulation trial, which requires computing all-pairs shortest paths in each trial. In addition, since activities are considered as dynamic nodes in the dynamically segmented spatial networks, the cost for allpairs shortest path computing gets higher than it would in the original network. Neighbor node filter reduces the computational cost in two ways. First, since the network does not change during Monte Carlo simulation trials, allpairs shortest paths only need to be computed once. Second, only shortest paths between static nodes need to be computed. The pseudocode for the neighbor node filter can be found in Algorithm 3. The algorithm first computes all-pairs shortest paths between static nodes of the original spatial network (line 1). Then, the algorithm seeks to avoid directly calculating all-pairs shortest paths between activities. Instead it determines these paths by stitching together shortest paths between static nodes in the original network PNA with paths between activities and the start and end of paths in PNA (lines 2–5). To determine the exact shortest path for each pair of activities, it needs to find the shortest one from up to 4 stitched together paths. An illustrative example of this step is shown in next paragraph. In the Monte Carlo simulations, the original network never changes since only activities are shuffled. Therefore, only distances between each pair of activities need to be computed; there is no need to recompute all-pairs shortest paths (line 7).
+with paths between the activities and the static nodes. Due to the activity shuffle, the dynamically segmented spatial network changes during each Monte Carlo simulation trial, which requires computing all-pairs shortest paths in each trial. In addition, since activities are considered as dynamic nodes in the dynamically segmented spatial networks, the cost for allpairs shortest path computing gets higher than it would in the original network. Neighbor node filter reduces the computational cost in two ways. First, since the network does not change during Monte Carlo simulation trials, allpairs shortest paths only need to be computed once. Second, only shortest paths between static nodes need to be computed. The pseudocode for the neighbor node filter can be found in Algorithm 3. The algorithm first computes all-pairs shortest paths between static nodes of the original spatial network (line 1). Then, the algorithm seeks to avoid directly calculating all-pairs shortest paths between activities. Instead it determines these paths by stitching together shortest paths between static nodes in the original network P<sub>N<sub>A</sub></sub> with paths between activities and the start and end of paths in P<sub>N<sub>A</sub></sub> (lines 2–5). To determine the exact shortest path for each pair of activities, it needs to find the shortest one from up to 4 stitched together paths. An illustrative example of this step is shown in next paragraph. In the Monte Carlo simulations, the original network never changes since only activities are shuffled. Therefore, only distances between each pair of activities need to be computed; there is no need to recompute all-pairs shortest paths (line 7).
+
+***
+> **Algorithm 3**. Significant Route Miner using the Neighbor Node Filter and Monte Carlo simulation speedup (SRM_NN)  
+**Inputs and Outputs are the same as SRM_Naive**  
+**Algorithm:**  
+{Step 1: Calculate shortest paths between activities}  
+1: P<sub>N<sub>A</sub></sub> <- shortest paths between active nodes in G  
+2: **for each** a<sub>i</sub> ∈ A **do**  
+3: --**for each** a<sub>j</sub> ∈ A **do**  
+4: ----P <- shortestpath(x<sub>i</sub>, x<sub>j</sub>) based on combining shortest paths in P<sub>N<sub>A</sub></sub> with the paths between each activity a<sub>i</sub> and a<sub>j</sub> and the nodes of their original edge  
+5: P <- shortest paths between all pairs of activities    
+6: Step 2 the same as SRM_Naive  
+7: Step 3 use Monte Carlo Speedup with reuse of P<sub>N<sub>A</sub></sub> in each trial  
+8: Step 4 the same as SRM_Naive  
+
+***
