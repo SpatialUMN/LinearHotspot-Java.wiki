@@ -7,7 +7,7 @@ Here are the definition of basic concepts to understand the algorithm.
 Fig. 1 shows an example of a spatial network where circles represent nodes and lines represent edges. A road network is an example of a spatial network where nodes represent street intersections and edges represent streets.
 
 
-**Definition 2**. _An activity set A is a collection of activities. An activity a ∈ A is an object of interest associated with only one edge e ∈ E and has a location in euclidean space. _  
+**Definition 2**.  _An activity set A is a collection of activities. An activity a ∈ A is an object of interest associated with only one edge e ∈ E and has a location in euclidean space._  
 
 In transportation planning, an activity may be the location of a pedestrian fatality; in crime analysis, an activity may be the location of a theft. Some of the edges in Fig. 1 are associated with a number of activities (e.g., edge <N<sub>1</sub>,N<sub>2</sub>> has four activities).
 
@@ -24,7 +24,7 @@ In Fig. 1, the weight inside <A<sub>9</sub>;N<sub>5</sub>,A<sub>8</sub>,N<sub>2<
 
 ![Fig.4](https://github.com/SpatialUMN/LinearHotspot-Java/blob/master/image/4.PNG)  
 
-**Definition 5**. _The density ratio of path p,  _
+**Definition 5**. _The density ratio of path p,_
 ![density_ratio](https://github.com/SpatialUMN/LinearHotspot-Java/blob/master/image/density_ratio.PNG)  [9], [12].  
 The density ratio of path p, λ<sub>p</sub> is the ratio of the activity density inside path p, a<sub>p</sub> / w<sub>p</sub> to the activity density outside p, |A|-a<sub>p</sub> / |W|-w<sub>p</sub>. Fig. 4 lists 3 shortest paths from Fig. 1, namely <A<sub>9</sub>,A<sub>6</sub>>, <A<sub>4</sub>,A<sub>10</sub>>, and <A<sub>1</sub>,A<sub>7</sub>>. Path <A<sub>9</sub>,A<sub>6</sub>> contains activities A9, A8, A5 and A6 and has a weight of 1.75, hence its density is 4/1.75 while the density outside is (10-4) / (7-1.75). Therefore, the density ratio of path <A<sub>9</sub>,A<sub>6</sub>>  is 4÷1.75/(10-4)÷(7-1.75) = 2. By similar calculation, path <A<sub>4</sub>,A<sub>10</sub>> has a density ratio of
 1.42 and path <A<sub>1</sub>,A<sub>7</sub>> has a density ratio of 14.    
