@@ -1,4 +1,23 @@
-Here are the definition of basic concepts to understand the algorithm.
+## Problem Statement  
+**Given:**
+1) A spatial network G = (N, E) with a set of geo-referenced activities A, each if which is associated with an edge.
+2) A density ratio threshold,  θ<sub>λ
+3) A p-value threshold, θ<sub>p and the corresponding number of Monte Carlo simulations needed, m,
+
+**Find:**    
+All shortest paths r ∈ R with λ<sub>r</sub>≥ θ<sub>λ</sub>, p-value ≤  θ<sub>p
+
+**Objective:**  
+Computational efficiency
+
+**Constraints:**
+1) r<sub>i</sub> ∈ R is not a sub-path of r<sub>j</sub> ∈ R for ∀r<sub>i</sub>, r<sub>j</sub> ∈ R
+where r<sub>i</sub> ≠ r<sub>j</sub>,
+2) ∀r<sub>i</sub>  ∈ R is not shorter than a minimum distance (φ)
+threshold θ<sub>φ</sub>
+3) Correctness and completeness  
+
+## Basic Concepts 
 
 **Definition 1**. _A spatial network G =(N,E) consists of a node set N and an edge set E, where each element n in N is associated with a pair of real numbers (x,y) representing the spatial location of the node in euclidean space [20]. Edge set E is a subset of the cross product N x N. Each element e = (n<sub>i</sub>, n<sub>j</sub>) in E is an edge that joins node n<sub>i</sub> to node n<sub>j</sub>._
 
