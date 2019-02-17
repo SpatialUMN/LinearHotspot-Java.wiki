@@ -1,0 +1,3 @@
+# Data Cleaning:  
+The input format of `Activity` file has 5 attributes:   Activity ID, Longitude, Latitude, Edge start node id and Edge end node id. The edge here is the one that contains the activity. Attributes are separated by `;`   
+In some cases, the activity file is separate with the road net work file. In other word, the activity file will only contain it own location information but no edge information. In this case the `Activity` file only has 3 attributes:   Activity ID, Longitude and Latitude. 
