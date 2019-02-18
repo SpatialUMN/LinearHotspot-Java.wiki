@@ -7,3 +7,6 @@ In some cases, the activity file is separate with the road net work file. In oth
 `activityPath` is the path to the original activity file.  
 `activityPathWrite` is the path of the output.  
 
+## Statistic Measure:
+
+
