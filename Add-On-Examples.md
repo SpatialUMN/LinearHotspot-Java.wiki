@@ -8,4 +8,4 @@ In some cases, the activity file is separate with the road net work file. In oth
 `activityPathWrite` is the path of the output.  
 
 ## Statistic Measure:
-There are plenty of ways to define "hotspot". The method we use is calculate the [density ratio](https://github.com/SpatialUMN/LinearHotspot-Java/wiki/Basic-Concepts/#Definition 5)
+There are plenty of ways to define "hotspot". The method we use is calculate the [density ratio](https://github.com/SpatialUMN/LinearHotspot-Java/wiki/Basic-Concepts/#Definition5)
