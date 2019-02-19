@@ -19,7 +19,8 @@ threshold θ<sub>φ</sub>
 
 ## Basic Concepts 
 
-**Definition 1**. _A spatial network G =(N,E) consists of a node set N and an edge set E, where each element n in N is associated with a pair of real numbers (x,y) representing the spatial location of the node in euclidean space [20]. Edge set E is a subset of the cross product N x N. Each element e = (n<sub>i</sub>, n<sub>j</sub>) in E is an edge that joins node n<sub>i</sub> to node n<sub>j</sub>._
+#### Definition 1.    
+_A spatial network G =(N,E) consists of a node set N and an edge set E, where each element n in N is associated with a pair of real numbers (x,y) representing the spatial location of the node in euclidean space [20]. Edge set E is a subset of the cross product N x N. Each element e = (n<sub>i</sub>, n<sub>j</sub>) in E is an edge that joins node n<sub>i</sub> to node n<sub>j</sub>._
 
 ![Fig.1](https://github.com/SpatialUMN/LinearHotspot-Java/blob/master/image/1.png)  Fig.1
 
