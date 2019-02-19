@@ -8,4 +8,10 @@ In some cases, the activity file is separate with the road net work file. In oth
 `activityPathWrite` is the path of the output.  
 
 ## Statistic Measure:
-There are plenty of ways to define "hotspot". The method we use is calculate the [density ratio](https://github.com/SpatialUMN/LinearHotspot-Java/wiki/Basic-Concepts/#Definition5)
+There are plenty of ways to define "hotspot". The method we use is to calculate the [density ratio](https://github.com/SpatialUMN/LinearHotspot-Java/wiki/Basic-Concepts#Definition-5). You can replace this method with your own way in [`StatisticMeasure.java`](https://github.com/SpatialUMN/LinearHotspot-Java/blob/master/src/StatisticMeasure.java) file.
+To define your own function, the input of the function contains two variables: `count` and `weight`. The data type for both variables are **double**.  
+`count` is the number of activities between two specific nodes(or activities) that is waiting to be checked as a hotspot.  
+`weight` is the total length of each road segments between two specific nodes (or activities)that is waiting to be checked as a hotspot.   
+Other build in variables that maybe used to define your own calculation:  
+`NetworkDataset.numTotalActivities`: Total number of activities in the input activity data.  
+`NetworkDataset.totalWeight`: Total length of the road segment in the input edge data.   
