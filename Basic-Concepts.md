@@ -2,7 +2,7 @@
 **Given:**
 1) A spatial network G = (N, E) with a set of geo-referenced activities A, each if which is associated with an edge.
 2) A density ratio threshold,  θ<sub>λ
-3) A p-value threshold, θ<sub>p and the corresponding number of Monte Carlo simulations needed, m,
+3) A p-value threshold, θ<sub>p</sub> and the corresponding number of Monte Carlo simulations needed, m,
 
 **Find:**    
 All shortest paths r ∈ R with λ<sub>r</sub>≥ θ<sub>λ</sub>, p-value ≤  θ<sub>p
