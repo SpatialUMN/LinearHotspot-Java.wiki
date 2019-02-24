@@ -1,1 +1,1 @@
-![diagram](https://github.com/SpatialUMN/LinearHotspot-Java/blob/master/image/diagram.png)
+![diagram]()
